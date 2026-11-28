@@ -1,0 +1,2 @@
+POCZĄTEK
+# Cel
